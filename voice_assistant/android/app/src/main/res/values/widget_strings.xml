@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_label">Ask me</string>
+    <string name="widget_mic_desc">Start voice assistant</string>
+    <string name="widget_description">Tap, speak, and hear the answer.</string>
+</resources>

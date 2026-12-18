@@ -1,0 +1,17 @@
+name: voice_assistant
+description: Tap a home-screen widget, speak, and hear the answer.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+  http: ^1.2.2
+
+flutter:
+  uses-material-design: true
